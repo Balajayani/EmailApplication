@@ -2,6 +2,7 @@ Email Application – Java Project
 This is a simple Java project that simulates an IT Support Administrator creating email accounts for new employees.
 
 📌 Features
+
 Generates an email in the format:
 firstname.lastname@department.company.com
 Allows selecting a department:
